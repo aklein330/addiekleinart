@@ -12,4 +12,4 @@ featured: false
 order: 90
 ---
 
-A bull moose rests in tall summer grass at the edge of the forest, antlers wide and posture easy. There's a stillness to the moose that feels almost enchanted, and I wanted the painting to share it.
+Draped in deep chocolate browns and emerging from a sea of bright summer green, this towering moose spreads his great antlers like branches against the dark pines. You can almost hear his majestic footsteps against the earth.

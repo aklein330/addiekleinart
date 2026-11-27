@@ -12,4 +12,4 @@ featured: false
 order: 70
 ---
 
-A scarlet macaw shows off every color it owns, red, blue and gold against a lush green background. Painting those feathers was pure joy and a little bit of wonder, a chance to use the boldest colors on my palette.
+This tropical dreamer wears the rainforest on his wings in scarlet, cobalt and sunflower gold. With every flight, he follows the call of wonder deeper into the green.

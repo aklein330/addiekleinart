@@ -11,4 +11,4 @@ featured: false
 order: 120
 ---
 
-An orange sun drops behind a line of dark pines while the sky above erupts in fiery, layered color. I wanted the heat of the light to feel almost tangible against the cool green trees.
+Just before dusk, an aurelion sun slips low behind the emerald pines and the forest begins to glow from within, every tree edged in fire beneath a sky of apricot and amber. It's a wild and fleeting radiance, the kind of magic that lasts only a moment but lingers long after the light is gone.

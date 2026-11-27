@@ -12,4 +12,4 @@ featured: false
 order: 180
 ---
 
-A tricolor guinea pig stands front and center, ready for adventure. Small creatures can have the biggest personalities, and this little explorer has plenty of it — and big plans for the day.
+Wrapped in soft caramel, cream and smoky grey against a misty green glow, this little explorer is small in size but enormous in spirit, carrying a pocketful of wonder and a heart full of adventure.

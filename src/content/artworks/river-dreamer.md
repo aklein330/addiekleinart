@@ -12,4 +12,4 @@ featured: false
 order: 130
 ---
 
-Just ears, eyes and a pink-tinged snout above calm blue water: a hippo caught mid-daydream. It's one of my favorite moments to paint, an animal completely at ease in its world — I like to imagine what she's dreaming about.
+Deep in a cool blue river, a hippo settles into the stillness, half awake and half adrift in dreams. Each slow shift of her majestic weight sends a low murmur rolling through the water, carried softly downstream upon the ripples, spreading her dreams out into the world.

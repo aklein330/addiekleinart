@@ -12,4 +12,4 @@ featured: false
 order: 40
 ---
 
-With bright orange eyes and tufted ears, this owl seems to know what tomorrow holds — and maybe a secret or two about you. I painted her perched in soft green light, as if she's been waiting for you to ask.
+In the heart of a sage-green forest lives an ancient spirit, feathered in dove grey and dusky mauve, with eyes like glowing embers and a gaze that reaches far beyond the trees. Those lucky enough to find her say she can reveal hidden paths that only the trees remember.

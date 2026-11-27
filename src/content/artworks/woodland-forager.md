@@ -12,4 +12,4 @@ featured: false
 order: 110
 ---
 
-A massive black bear fills the canvas, calm and majestic, like the quiet king of the woods. I painted his fur in rich, layered darks so the light catches the texture and gives him real weight and presence.
+Cloaked in inky black with a warm, honey-brown muzzle, this mighty bear fills the frame with quiet power. As the keeper of the deep woods, he seems to carry the secrets of ancient whispers on his massive shoulders.

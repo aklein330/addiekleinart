@@ -8,7 +8,8 @@ medium: Oil on canvas
 dimensions: "20 × 24 in"
 prints: true
 featured: false
+hero: true
 order: 80
 ---
 
-A pale moon hangs over a deep blue sea, spilling a golden path across the water. The ripples are built from layered strokes so the reflection seems to shimmer as you move, like the tide is being pulled toward you.
+A magical moon hangs over a midnight sea, spilling a shimmering golden path across the water as if inviting you to immerse yourself beneath the waves. Below, a secret world glimmers in the moonlight, waiting to be discovered.

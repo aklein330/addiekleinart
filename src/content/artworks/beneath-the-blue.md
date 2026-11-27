@@ -12,4 +12,4 @@ featured: false
 order: 240
 ---
 
-A humpback bursts from the deep, barnacled fin raised to the sky and spray scattering like stars. I wanted to capture that breathless second when something enormous and gentle rises out of the blue to say hello.
+Bursting from a sapphire sea in a whirl of white spray, this humpback twists toward the pale blue sky, its barnacled fin flashing gold in the light. Its soulful song lingers in the depths below, a melody as vast and mysterious as the blue itself.

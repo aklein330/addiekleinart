@@ -8,8 +8,8 @@ medium: Oil on canvas
 dimensions: "18 × 24 in"
 status: nfs
 prints: true
-featured: true
+featured: false
 order: 50
 ---
 
-Glassy planets float through a violet cosmos speckled with stars, drifting above a glowing orange horizon. Painting it felt like daydreaming on a clear night and letting my imagination wander far past the edge of the sky.
+Glassy planets hang suspended in an amethyst sky, each one holding a tiny world of its own. All around them, swirling galaxies and scattered stardust glitter like jewels, turning the quiet of space into a treasure chest of light.

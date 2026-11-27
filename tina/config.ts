@@ -76,6 +76,12 @@ export default defineConfig({
           },
           { type: 'boolean', name: 'featured', label: 'Feature on home page' },
           {
+            type: 'boolean',
+            name: 'hero',
+            label: 'Main home page image',
+            description: 'Shows this painting as the large image at the top of the home page. Only turn this on for one painting.',
+          },
+          {
             type: 'number',
             name: 'order',
             label: 'Sort order',

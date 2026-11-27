@@ -12,4 +12,4 @@ featured: false
 order: 140
 ---
 
-A manatee glides slowly through deep teal water, as unhurried as can be. Its soft, mottled skin was a joy to build up in layers of grey, and I hope the calm drifts right off the canvas.
+In the deep teal silence of the sea, this timeless drifter moves like a phantom of the tides. Through the sunlit shallows, it glides with an old, quiet magic all its own.

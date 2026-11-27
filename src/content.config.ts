@@ -16,6 +16,7 @@ const artworks = defineCollection({
     category: z.enum(['landscape', 'animal', 'otherworldly']),
     visible: z.boolean().default(true),
     featured: z.boolean().default(false),
+    hero: z.boolean().default(false),
     order: z.number().default(100),
     status: z.enum(['available', 'sold', 'nfs']).nullish(),
     price: z.number().nullish(),

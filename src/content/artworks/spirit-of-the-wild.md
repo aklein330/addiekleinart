@@ -12,4 +12,4 @@ featured: false
 order: 25
 ---
 
-A grey and white horse faces forward, mane lifted by a wind you can almost feel. I kept the background quiet so all the energy lives in the brushstrokes of the mane, wild and free.
+Silver and storm-grey, with a mane streaked in honey and smoke, this horse seems to have galloped straight out of the wind itself. Untamed and free, every windswept strand carries the restless magic of the open plains.

@@ -1,24 +1,43 @@
 ---
-import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Gallery from '../components/Gallery.astro';
+import HeroSlide from '../components/HeroSlide.astro';
 import { getArtworks } from '../lib/artworks';
 import { site } from '../site.config';
 
 const artworks = await getArtworks();
 const featured = artworks.filter((a) => a.data.featured);
-const [hero, ...selected] = featured.length ? featured : artworks;
+const flagged = artworks.filter((a) => a.data.hero);
+const heroes = flagged.length ? flagged : [featured[0] ?? artworks[0]];
+const heroIds = new Set(heroes.map((a) => a.id));
+const selected = (featured.length ? featured : artworks).filter((a) => !heroIds.has(a.id));
+const pickRandomHero = `(function () {
+  var script = document.currentScript;
+  var options = script.parentElement.querySelectorAll('template[data-hero-option]');
+  var pick = options[Math.floor(Math.random() * options.length)];
+  script.parentElement.insertBefore(pick.content.cloneNode(true), script);
+})();`;
 ---
 
 <Base>
   <section class="hero container">
-    <a href={`/portfolio/${hero.id}`} class="hero-image">
-      <Image src={hero.data.image} alt={hero.data.alt} widths={[800, 1400, 2000]} sizes="100vw" loading="eager" />
-    </a>
-    <div class="hero-caption">
-      <span>{[hero.data.title, hero.data.year].filter(Boolean).join(', ')}</span>
-      {hero.data.medium && <span>{hero.data.medium}</span>}
-    </div>
+    {
+      heroes.length === 1 ? (
+        <HeroSlide artwork={heroes[0]} />
+      ) : (
+        <>
+          {heroes.map((hero) => (
+            <template data-hero-option>
+              <HeroSlide artwork={hero} />
+            </template>
+          ))}
+          <noscript>
+            <HeroSlide artwork={heroes[0]} />
+          </noscript>
+          <script is:inline set:html={pickRandomHero} />
+        </>
+      )
+    }
   </section>
 
   <section class="intro container narrow">
@@ -38,27 +57,6 @@ const [hero, ...selected] = featured.length ? featured : artworks;
 <style>
   .hero {
     padding-top: clamp(1rem, 3vw, 2rem);
-  }
-
-  .hero-image {
-    display: block;
-    overflow: hidden;
-    background: var(--paper-deep);
-  }
-
-  .hero-image :global(img) {
-    width: 100%;
-    max-height: 78vh;
-    object-fit: cover;
-  }
-
-  .hero-caption {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 0.9rem;
-    font-size: 0.78rem;
-    color: var(--muted);
-    letter-spacing: 0.04em;
   }
 
   .intro {

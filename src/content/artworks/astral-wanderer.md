@@ -6,10 +6,10 @@ category: otherworldly
 year: 2026
 medium: Oil on canvas
 dimensions: "18 × 24 in"
-status: nfs
+status: available
 prints: true
 featured: false
 order: 230
 ---
 
-A small green visitor strolls through a curtain of falling color, with streaks of red, orange and gold raining down like stardust. I let the drips run so the whole scene stays in motion, as if he's wandering through a meteor shower.
+A dreamy-eyed wanderer strolls through a shower of falling stars, the cosmos raining down around him in ribbons of fire and gold. Unhurried and unafraid, he follows the light wherever it leads, happily lost in the wonder of it all.

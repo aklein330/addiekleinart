@@ -11,4 +11,4 @@ featured: false
 order: 190
 ---
 
-Blues, whites and deep greens weave together into a landscape that's more felt than seen, as if the night itself were spun from threads of starlight. I layered texture on texture until the darkness seemed to glow from within.
+Midnight blues, frosted whites and deep forest greens tangle into a dreamy nightscape, as if the stars had come unraveled and stitched themselves into the trees. It's the kind of night that glows softly with secrets only the moon can see.

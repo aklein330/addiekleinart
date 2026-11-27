@@ -12,4 +12,4 @@ featured: true
 order: 20
 ---
 
-This elephant walks toward you in a glow of orange, red and gold, ears spread wide as if she's carrying an old story with every step. I wanted the warm colors to hold the strength, gentleness and quiet wisdom I feel from these animals.
+Bathed in glowing orange, mulberry and gold, this gentle giant seems to step right out of an ancient story, each footfall carrying a quiet kind of magic. There's strength here and tenderness too, like a wise guardian who remembers everything the earth has ever whispered.

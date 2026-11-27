@@ -8,8 +8,8 @@ medium: Oil on canvas
 dimensions: "12 × 12 in"
 status: nfs
 prints: true
-featured: false
+featured: true
 order: 170
 ---
 
-A pale green traveler gazes out at a band of light fading into deep space. I wanted her to feel thoughtful rather than strange — a fellow wanderer, a long way from home and wondering about the stars just like we do.
+Leaving the stars behind, this galactic traveler pauses at the shimmering threshold of a brand-new realm, where ribbons of cream and blush light glow against the indigo dark. Thoughtful and brave, she gazes ahead, ready to discover what lies on the other side.

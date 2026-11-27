@@ -7,8 +7,8 @@ year: 2026
 medium: Oil on canvas
 dimensions: "16 × 20 in"
 prints: true
-featured: false
+featured: true
 order: 150
 ---
 
-Layers of crimson, rose and tangerine melt into one another the way the sky does in the first minutes of morning. It's less a place than a feeling: the quiet, glowing moment when the world opens its eyes.
+Dawn melts into the sky with drips of rose and coral orange, casting a gentle spell that wakes the world. The day opens softly, glowing with the promise of something wonderful.

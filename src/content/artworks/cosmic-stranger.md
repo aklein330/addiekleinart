@@ -6,10 +6,10 @@ category: otherworldly
 year: 2026
 medium: Oil on canvas
 dimensions: "18 × 24 in"
-status: nfs
+status: available
 prints: true
 featured: false
 order: 100
 ---
 
-Half-hidden in tall grass at the edge of a patterned forest, a tiny green stranger pauses to take in the view. I love the idea of a visitor from far away discovering something wondrous in our ordinary woods.
+Beneath a starlit sky of midnight blue, a tiny green visitor peeks out from an enchanted forest of copper and gold. Far from home and wide-eyed with wonder, this stranger has stumbled upon a world just as magical as the stars.

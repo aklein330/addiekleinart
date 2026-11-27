@@ -7,8 +7,8 @@ year: 2026
 medium: Oil on canvas
 dimensions: "20 × 24 in"
 prints: true
-featured: true
+featured: false
 order: 10
 ---
 
-A blazing sun sinks into the sea, pulling a ribbon of gold across the water. I built the sky in thick, layered strokes of crimson, violet and orange so the light feels like it is still moving — that last quiet moment before the day lets go.
+A blazing sun melts into the sea, setting the sky alight in crimson, violet and orange, as though the horizon itself were humming with fire. Everything slows and turns to gold in that last serene moment before the day lets go.

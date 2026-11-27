@@ -12,4 +12,4 @@ featured: false
 order: 60
 ---
 
-A grey wolf watches from among the trees, amber eyes steady and calm, as if still listening for the moon's reply. I built his fur in layered, textured strokes so he feels both wild and close enough to touch.
+In a coat of silver and ash, a lone wolf sits among rust-red trees and mossy green shadows, still carrying the echo of last night's song. Wild and watchful, he waits in the quiet between howls for the moon to call him home.
